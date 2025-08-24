@@ -1,0 +1,20 @@
+{
+  "name": "proyecto2_web-server",
+  "version": "0.0.1",
+  "description": "proyecto de prueba web server",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/app.js"
+  },
+  "author": "Nico Gasco",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "env-var": "^7.5.0",
+    "express": "^4.21.2"
+  }
+}
